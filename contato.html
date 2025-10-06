@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glow - Maquiagens e Beleza</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/png" href="img/batom.png">
+</head>
+<body>
+
+ <header>
+        <div class="container">
+            <h1>Glow Makeup Studio</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="servicos.html">Serviços</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+ <section id="contato" class="contato-section">
+        <div class="container contato-grid">
+            <div class="contato-form">
+                <h2>Fale Conosco</h2>
+                <form action="#" method="POST">
+                    <div class="form-group">
+                        <label for="nome">Nome Completo</label>
+                        <input type="text" id="nome" name="nome" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="assunto">Assunto</label>
+                        <select id="assunto" name="assunto" required>
+                            <option value="">Selecione um assunto</option>
+                            <option value="orcamento">Orçamento e Agendamento</option>
+                            <option value="parceria">Parceria/Mídia</option>
+                            <option value="duvidas">Dúvidas Gerais</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="mensagem">Mensagem (Opcional)</label>
+                        <textarea id="mensagem" name="mensagem" rows="4"></textarea>
+                    </div>
+                    <button type="submit" class="btn">Enviar Mensagem</button>
+                </form>
+            </div>
+
+            <div class="foto-vertical">
+                <img src="img/modelo-contato.jpg">
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Glow Makeup Studio. Todos os direitos reservados.</p>
+            <div class="redes-sociais">
+                <a href="#" target="_blank" aria-label="Instagram"><i class="fab fa-instagram">
+                      <img src="img/facebook.png" height="32px" width="32px">
+                </i></a>
+
+                <a href="#" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f">
+                     <img src="img/instagram.png" height="32px" width="32px">
+                </i></a>
+                
+                <a href="https://github.com/giulia-nabelli?tab=projects" target="_blank" aria-label="Github"><i class="fab fa-github">
+                     <img src="img/github.png" height="32px" width="32px">
+                </i></a>
+            </div>
+        </div>
+    </footer>
+</body>    
